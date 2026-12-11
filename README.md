@@ -18,6 +18,8 @@ Due to the eol of vue2, vue2 is no longer supported. vue2 can be used with `v4.0
 
 [vue-swipe-modal-docs.takumaru.dev](https://vue-swipe-modal-docs.takumaru.dev/)
 
+Portfolio case study: [vue-swipe-modal on takumaru.dev](https://takumaru.dev/works/vue-swipe-modal)
+
 ## Getting Started
 ### 1. Install
 #### vue3
