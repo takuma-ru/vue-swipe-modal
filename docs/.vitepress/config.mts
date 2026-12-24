@@ -58,7 +58,7 @@ export default defineConfig({
 
     footer: {
       message: "Released under the MIT License.",
-      copyright: "Copyright © 2023-present takuma-ru",
+      copyright: "Copyright © 2023-present <a href=\"https://takumaru.dev/about\">takuma-ru (takumaru)</a>",
     },
 
     sidebar: [
